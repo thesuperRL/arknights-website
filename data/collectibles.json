@@ -51,9 +51,12 @@
   {
     "id": "ancient-fresco",
     "name": "Ancient Fresco",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "When an enemy enters or is freed from Levitation and/or Weightless, they take 1000 Arts damage and are Silenced for 10 secondsWalk out of the cave, and raise your head. This has never been right, even since antiquity.",
+    "isVersions": [
+      "Expeditioner's Joklumarkar",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Ancient_Fresco.png"
   },
   {
     "id": "ancient-gaulish-silver-coin",
@@ -446,9 +449,13 @@
   {
     "id": "broken-wand---harmony",
     "name": "Broken Wand - Harmony",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "For every Caster Operator on the field, all allies deal +12% Arts damage (stacks up to 8 times)The solos have their merits, but a chorus can destroy everything.",
+    "isVersions": [
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Broken_Wand_-_Harmony.png"
   },
   {
     "id": "broken-wand---malediction",
@@ -462,8 +469,10 @@
   {
     "id": "broken-wand---training",
     "name": "Broken Wand - Training",
-    "description": "",
-    "isVersions": [],
+    "description": "Immediately Promote a Caster Operator (Does not require Hope)\"After watching the 'performance' of certain casters, I decided to quietly put away the Leithanian textbook.\"",
+    "isVersions": [
+      "All themes"
+    ],
     "imagePath": ""
   },
   {
@@ -881,9 +890,14 @@
   {
     "id": "extra-pungent-coffee-beans",
     "name": "Extra-Pungent Coffee Beans",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "Squad Size Limit +1, Deployment Limit +1, Objective Shield +1Coffee growers feed their beans to a rare, unusual-smelling breed of fowlbeast before extracting and processing them from its excrement. The unique aroma produced by the beast's gastric acid fermentation triples the price of the coffee beans.",
+    "isVersions": [
+      "Mizuki & Caerula Arbor",
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Extra-Pungent_Coffee_Beans.png"
   },
   {
     "id": "familiar-sculpture",
@@ -1717,9 +1731,13 @@
   {
     "id": "living-woodplate",
     "name": "Living Woodplate",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "All allied melee units gain a Barrier equal to 50% of their Max HP on deploymentThe shamans know how trees will cling to survival, so they invite the trees to become armor for a warrior possessing a similar will.",
+    "isVersions": [
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Living_Woodplate.png"
   },
   {
     "id": "lost-key",
@@ -2021,16 +2039,25 @@
   {
     "id": "pure-white-dance-shoes",
     "name": "Pure White Dance Shoes",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "Can deploy Ranged Operators on Low Ground tilesThe Ursus dancer's steps are swift and elegant, her body moving as she wills.",
+    "isVersions": [
+      "Phantom & Crimson Solitaire",
+      "Mizuki & Caerula Arbor",
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Pure_White_Dance_Shoes.png"
   },
   {
     "id": "rainbow-jar",
     "name": "Rainbow Jar",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "Whenever an enemy enters the Objective Point, immediately selects a random Operator waiting to be re-deployable, and reduces their Redeployment Time by halfIt is usually placed by the Sami people wherever the rainbow falls. They are meticulously maintained in order to withstand the untraceable catastrophes, both natural and man-made.",
+    "isVersions": [
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables"
+    ],
+    "imagePath": "images/collectibles/Rainbow_Jar.png"
   },
   {
     "id": "ranged-co-op---assassination",
@@ -2379,6 +2406,18 @@
     "imagePath": "images/collectibles/Support_Landmine_Set.png"
   },
   {
+    "id": "support-mr.-boom",
+    "name": "Support Mr. Boom",
+    "description": "Bring a Mr. Boom along to each battleAn emergency Mr. Boom provided to field operators.",
+    "isVersions": [
+      "Mizuki & Caerula Arbor",
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Support_Mr._Boom.png"
+  },
+  {
     "id": "support-replenishment-station",
     "name": "Support Replenishment Station",
     "description": "Bring a Portable Supply Station along to each battleAn emergency Portable Supply Station provided to field operators.",
@@ -2494,6 +2533,18 @@
     "imagePath": "images/collectibles/Timeworn_Poetry_Strips.png"
   },
   {
+    "id": "topographical-map",
+    "name": "Topographical Map",
+    "description": "+1 Deployment Limit, all friendly units gain +4% DEFA hand-drawn map that exudes a sense of antiquity. The labels and corresponding terrain have been enlarged, and there seems to be something off about its scale.",
+    "isVersions": [
+      "Mizuki & Caerula Arbor",
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Topographical_Map.png"
+  },
+  {
     "id": "universal-key",
     "name": "Universal Key",
     "description": "Hope +6An old, silver key. It can open any door. As the keeper, the troupe's butler naturally needs a key that unlocks all the secrets here.",
@@ -2545,9 +2596,15 @@
   {
     "id": "vampire's-bed",
     "name": "Vampire's Bed",
-    "description": "",
-    "isVersions": [],
-    "imagePath": ""
+    "description": "Immediately gain +8 Life Points.A lavish-looking coffin that matches the castle's aesthetics well. However, Warfarin says this is merely a stereotype.",
+    "isVersions": [
+      "Phantom & Crimson Solitaire",
+      "Mizuki & Caerula Arbor",
+      "Expeditioner's Joklumarkar",
+      "Sarkaz's Furnaceside Fables",
+      "Sui's Garden of Grotesqueries"
+    ],
+    "imagePath": "images/collectibles/Vampire_s_Bed.png"
   },
   {
     "id": "vanilla-soda",
