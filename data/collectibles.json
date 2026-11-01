@@ -113,15 +113,6 @@
     "imagePath": ""
   },
   {
-    "id": "antique-coins",
-    "name": "Antique Coins",
-    "description": "Immediately gain/add +10 Originium IngotsAn ancient, rusty coin, weathered to the point where one can no longer identify its age. Things like these are all too common throughout Terra's barrens.",
-    "isVersions": [
-      "All themes"
-    ],
-    "imagePath": ""
-  },
-  {
     "id": "arts-killer",
     "name": "\"Arts Killer\"",
     "description": "All friendly units have +15% Arts DodgeConsidering how Originium Arts and music go hand in hand in Leithanien, it's quite amazing someone came up with the bright idea of combating Arts with noise like this.",
@@ -133,19 +124,6 @@
       "Sui's Garden of Grotesqueries"
     ],
     "imagePath": "images/collectibles/Arts_Killer.png"
-  },
-  {
-    "id": "assault-co-op---sharp-blade",
-    "name": "Assault Co-op - Sharp Blade",
-    "description": "Increases the ATK of Vanguard and Guard Operators by +8% for each Vanguard or Guard Operator in the combat squadUse the sharpest spear to strike the hardest shield. I guarantee you that the shield will break first, trust me.",
-    "isVersions": [
-      "Ceobe's Fungimist",
-      "Phantom & Crimson Solitaire",
-      "Mizuki & Caerula Arbor",
-      "Expeditioner's Joklumarkar",
-      "Sarkaz's Furnaceside Fables"
-    ],
-    "imagePath": ""
   },
   {
     "id": "assault-co-op---skirmish",
@@ -419,15 +397,6 @@
     "imagePath": ""
   },
   {
-    "id": "broken-wand---arts-weaving",
-    "name": "Broken Wand - Arts Weaving",
-    "description": "Caster Operators have +25% ATKThose who gaze up at the great spires in Leithanien often see some strange or even celestial phenomena.",
-    "isVersions": [
-      "All themes"
-    ],
-    "imagePath": ""
-  },
-  {
     "id": "broken-wand---chanting",
     "name": "Broken Wand - Chanting",
     "description": "Caster Operators have +40 ASPDThough the relationship between music and Arts is marvelous indeed, umm, this is not an excuse for some peoples' tone-deafness.",
@@ -552,16 +521,6 @@
       "Sui's Garden of Grotesqueries"
     ],
     "imagePath": "images/collectibles/Children_s_Puppet.png"
-  },
-  {
-    "id": "chitinous-ripper",
-    "name": "Chitinous Ripper",
-    "description": "When a battle begins, a random Operator will have +100% ATK and +100% HP for that battleA more efficient way of growing an exoskeleton. It can tear prey apart, resist impact, and also be turned into a delicacy for its kin.",
-    "isVersions": [
-      "Mizuki & Caerula Arbor",
-      "Sarkaz's Furnaceside Fables"
-    ],
-    "imagePath": "images/collectibles/Chitinous_Ripper.png"
   },
   {
     "id": "chivalric-commandments---new-edition",
@@ -973,16 +932,6 @@
       "All themes"
     ],
     "imagePath": ""
-  },
-  {
-    "id": "fearless-blade",
-    "name": "Fearless Blade",
-    "description": "When the battle begins, the Operator with the highest DP Cost gains +50% ATK and DEFBefore Kazdel's gates he stood, an impregnable bulwark. Gaulish artilleries, Leithanian casters, and Victorian Knights all took their shots at him. Yet, even when the gates fell and the coalition retreated, the Goliath did not yield an inch.",
-    "isVersions": [
-      "Sarkaz's Furnaceside Fables",
-      "Sui's Garden of Grotesqueries"
-    ],
-    "imagePath": "images/collectibles/Fearless_Blade.png"
   },
   {
     "id": "featured-canned-meat",
@@ -1522,16 +1471,6 @@
       "Sui's Garden of Grotesqueries"
     ],
     "imagePath": "images/collectibles/Iron_Guard_-_Moving_Fortress.png"
-  },
-  {
-    "id": "iron-guard---rampart",
-    "name": "Iron Guard - Rampart",
-    "description": "For every Defender Operator on the field, all allies take 10% less physical damage (Stacks up to 8 times)Gather sand to form a tower, and gaze upon enemies from above.",
-    "isVersions": [
-      "Expeditioner's Joklumarkar",
-      "Sui's Garden of Grotesqueries"
-    ],
-    "imagePath": "images/collectibles/Iron_Guard_-_Rampart.png"
   },
   {
     "id": "iron-guard---training",
@@ -2462,17 +2401,6 @@
       "Sarkaz's Furnaceside Fables"
     ],
     "imagePath": "images/collectibles/Surging_Feast.png"
-  },
-  {
-    "id": "survivor-contract",
-    "name": "Survivor Contract",
-    "description": "At the start of battle, a random Operator gains +20% ATK and DEF, plus an additional +20% at the end of each (victorious) battleA very long contract, in which every term and condition is the result of experience, leaving no room for chance or sentiment. Satisfy them all to be the final survivor.",
-    "isVersions": [
-      "Mizuki & Caerula Arbor",
-      "Sarkaz's Furnaceside Fables",
-      "Sui's Garden of Grotesqueries"
-    ],
-    "imagePath": "images/collectibles/Survivor_Contract.png"
   },
   {
     "id": "the-return",
